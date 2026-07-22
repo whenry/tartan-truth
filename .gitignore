@@ -1,0 +1,15 @@
+# Binaries
+/tartan-truth
+/dist/
+*.exe
+*.out
+
+# Go
+*.test
+coverage.out
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
