@@ -1,0 +1,13 @@
+{
+  "name": "Tartan Truth",
+  "short_name": "Tartan Truth",
+  "description": "Documented evidence of handicap manipulation at The Club at Tartan Fields MGA.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f7f5ef",
+  "theme_color": "#f7f5ef",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
